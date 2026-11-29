@@ -2,6 +2,10 @@
 
 Software engineer in Long Beach, CA. Go and PHP are my strongest languages, with Python and JavaScript in daily use. I write production code, not just architecture docs.
 
+## API & integrations
+
+I write every client and customer integration myself — protocol work that spans SOAP, JSON/REST, and even AS400, because the platform has to talk to whatever system the other side runs. Years of making incompatible systems talk to each other.
+
 ## What I build
 
 - **Production AI agents against live systems** — Claude and local-model agent teams running against Everflow's MCP server in production: read-only by default, a separate human-approved write path, full audit trail.
