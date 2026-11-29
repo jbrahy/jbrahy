@@ -9,7 +9,7 @@ I write every client and customer integration myself — protocol work that span
 ## What I build
 
 - **Production AI agents against live systems** — Claude and local-model agent teams running against Everflow's MCP server in production: read-only by default, a separate human-approved write path, full audit trail.
-- **[GopherMind](https://github.com/PMSLLC/gophermind.com)** — a tiny, hackable AI coding agent: a single Go binary pointed at your own OpenAI-compatible LLM, safety built in, no cloud lock-in.
+- **[TeamGopher](https://github.com/jbrahy/TeamGopher)** — GopherMind, a tiny hackable AI coding agent (single Go binary, your own OpenAI-compatible LLM, no cloud lock-in), paired with Burrow, a tested multi-language function library keyed by a language-neutral contract so agents reuse proven code instead of rebuilding it.
 - **[BraiNIXOS](https://github.com/jbrahy/BraiNIXOS)** — a security-first, capability-based microkernel written end to end in Rust (no_std), built to serve LLM inference securely to remote clients.
 - **Messaging bot platforms** — bots across SMS, Telegram, and Signal serving millions of consumers.
 
