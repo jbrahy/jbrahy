@@ -1,35 +1,35 @@
-# Pocket Aces
+# John Brahy
 
-**Fractional executives, extended by AI, accountable by name.**
+I build the infrastructure that lets AI agents do real work safely: coding agents that run against a model you control, tool access with approval gates and audit trails, and verified code an agent can reuse instead of regenerating.
 
-I'm John Brahy, founder of [Pocket Aces LLC](https://pocketacesllc.com) in Long Beach, CA.
+25+ years shipping production systems. CTO at Ad Trust Marketing since 2012, where I wrote the data platforms (2 to 5 million inbound records a day) and the publishing stack (up to 1M visitors and 100K conversions a day). Long Beach, CA.
 
-Pocket Aces puts a senior executive in your pocket for a share of the week. Each ace leads the work, makes the decisions and answers for the result. AI agents handle the volume work under the ace's direction, and the ace reviews everything that ships. You get senior judgment and a small team's output without a full-time hire.
+## What I'm building
 
-## Pick the role you need
+**[GopherMind](https://github.com/PMSLLC/gophermind.com)**: a single-binary Go coding agent for any OpenAI-compatible model, local or hosted. File paths are contained to the repo, shell commands go through a deny-list, and mutating actions hit an approval gate. Plugins run in a WASM sandbox, and it both serves and consumes MCP.
 
-| Ace | What they do |
-|---|---|
-| CTO | Architecture, engineering leadership and delivery |
-| CAIO | AI strategy, agent engineering and governance |
-| Forward Deployed Engineer | An engineer embedded in your team |
-| CISO and security | Security leadership and review |
-| COO and operations | Process, people and execution |
-| CMO and growth | Marketing and growth |
-| Chief of Sales | Pipeline and revenue |
-| Quality assurance, IT, compliance and contracts | Supporting roles |
+```
+brew install jbrahy/tap/gophermind
+```
 
-## How it works
+**[mcp-server-starter](https://github.com/jbrahy/mcp-server-starter)**: MCP server templates that start production-shaped, with OAuth Protected Resource Metadata, Origin allowlisting, secret redaction and a compliance matrix graded against the spec.
 
-1. **We match you with an ace.** Tell us the role and the hours, and we name the ace who fits.
-2. **The ace leads.** Your ace sets priorities, makes the decisions and is accountable for the result.
-3. **Agents extend the ace.** AI agents do the volume work under the ace's direction.
-4. **You get a weekly report.** A clear account of what shipped and what's next.
+**Agent monitoring in production**: Claude and agent teams watching a live affiliate network over Everflow's MCP server, with read-only access by default and a separate human-approved write path. Everflow wrote it up as a [customer masterclass](https://www.everflow.io/masterclass/how-john-brahy-turns-claude-everflows-mcp-and-ai-agents-into-a-real-time-network-watchtower).
 
-Engagements run at 20, 10 or 5 hours a week.
+**A fully local stack**: Gemma 4, a nomic embedder and GopherMind running on one laptop under launchd, no cloud required.
 
-## Talk to us
+## Also on GitHub
 
-- Website: [pocketacesllc.com](https://pocketacesllc.com)
-- Book a call: [calendar.app.google/kqd8bmgHzBjFLxZw5](https://calendar.app.google/kqd8bmgHzBjFLxZw5)
-- Email: [john@brahy.com](mailto:john@brahy.com)
+- [HuShield](https://github.com/Hushield/hushield): community spam call and text filter. Devices are identified by Apple App Attest, not accounts, so it stores no PII.
+- [git-wrapper](https://github.com/PMSLLC/git-wrapper): a transparent `git` shim that blocks code-execution traps before git runs. Useful when agents clone untrusted repos.
+- [JSONLView](https://github.com/PMSLLC/jsonl-view): a native macOS viewer for Claude Code session transcripts.
+- [goCloak](https://github.com/PMSLLC/gocloak): encrypted, mutually authenticated connections to private services through a public endpoint that answers nothing it cannot authenticate.
+- [aidetect](https://github.com/jbrahy/aidetect): checks whether audio, image or video files show evidence of generative AI. Go stdlib only.
+
+## Stack
+
+Go, PHP, Python, MySQL, Postgres, AWS and OCI, Linux and OpenBSD. Claude Code every day.
+
+## Contact
+
+[john@brahy.com](mailto:john@brahy.com)
