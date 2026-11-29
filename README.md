@@ -1,35 +1,22 @@
-# Pocket Aces
+# Hi, I'm John Brahy
 
-**Fractional executives, extended by AI, accountable by name.**
+CTO and co-founder based in Long Beach, CA, building production AI agent systems.
 
-I'm John Brahy, founder of [Pocket Aces LLC](https://pocketacesllc.com) in Long Beach, CA.
+## What I build
 
-Pocket Aces puts a senior executive in your pocket for a share of the week. Each ace leads the work, makes the decisions and answers for the result. AI agents handle the volume work under the ace's direction, and the ace reviews everything that ships. You get senior judgment and a small team's output without a full-time hire.
+- **Production AI agents against live systems** — Claude and local-model agent teams running against Everflow's MCP server in production: read-only by default, a separate human-approved write path, full audit trail.
+- **[GopherMind](https://github.com/PMSLLC/gophermind.com)** — a tiny, hackable AI coding agent: a single Go binary pointed at your own OpenAI-compatible LLM, safety built in, no cloud lock-in.
+- **[BraiNIXOS](https://github.com/jbrahy/BraiNIXOS)** — a security-first, capability-based microkernel written end to end in Rust (no_std), built to serve LLM inference securely to remote clients.
+- **Messaging bot platforms** — bots across SMS, Telegram, and Signal serving a company with 1,000+ clients and millions of consumers.
 
-## Pick the role you need
+## Background
 
-| Ace | What they do |
-|---|---|
-| CTO | Architecture, engineering leadership and delivery |
-| CAIO | AI strategy, agent engineering and governance |
-| Forward Deployed Engineer | An engineer embedded in your team |
-| CISO and security | Security leadership and review |
-| COO and operations | Process, people and execution |
-| CMO and growth | Marketing and growth |
-| Chief of Sales | Pipeline and revenue |
-| Quality assurance, IT, compliance and contracts | Supporting roles |
+CTO and co-founder, Ad Trust Marketing, since 2012 — sole technical lead for a 20-person company serving 1,000 clients and millions of consumers. Platforms I wrote process 2-5M inbound records a day and push 4-10x that back out; the publishing side has served up to 1M visitors and 100K conversions a day at peak.
 
-## How it works
+B.S. Computer Information Systems, DeVry Institute of Technology.
 
-1. **We match you with an ace.** Tell us the role and the hours, and we name the ace who fits.
-2. **The ace leads.** Your ace sets priorities, makes the decisions and is accountable for the result.
-3. **Agents extend the ace.** AI agents do the volume work under the ace's direction.
-4. **You get a weekly report.** A clear account of what shipped and what's next.
+Go and PHP are my strongest languages, with Python and JavaScript in daily use.
 
-Engagements run at 20, 10 or 5 hours a week.
+## Contact
 
-## Talk to us
-
-- Website: [pocketacesllc.com](https://pocketacesllc.com)
-- Book a call: [calendar.app.google/kqd8bmgHzBjFLxZw5](https://calendar.app.google/kqd8bmgHzBjFLxZw5)
-- Email: [john@brahy.com](mailto:john@brahy.com)
+[john@brahy.com](mailto:john@brahy.com) · Long Beach, CA
