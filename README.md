@@ -1,6 +1,6 @@
 # John Brahy
 
-Software engineer in Long Beach, CA. Go and PHP are my strongest languages, with Python and JavaScript in daily use. I write production code, not just architecture docs.
+Software engineer in Long Beach, CA. I write production code, not just architecture docs.
 
 ## API & integrations
 
